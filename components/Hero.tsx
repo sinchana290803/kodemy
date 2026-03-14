@@ -36,7 +36,7 @@ export default function Hero() {
                 Browse Courses
               </Link>
               <Link
-                href="/signup"
+                href="/sign-up"
                 className="inline-flex items-center justify-center rounded-lg border-2 border-white/30 bg-white/5 px-6 py-3 text-base font-semibold text-white backdrop-blur transition-all hover:border-white/50 hover:bg-white/10"
               >
                 Sign Up Free
